@@ -1,6 +1,6 @@
 cask "omniview-feature-ui-next" do
-  version "0.36.1-feature-ui-next.1340.1"
-  sha256 "f3cbf61945e49d578b296fcb7f22b741cecfe42642be4263928edba55b6e46a0"
+  version "0.36.1-feature-ui-next.1344.1"
+  sha256 "1239b421a865f46e5cbffde7cdc475ebdd58a33b1655cbb7f1c39f2fa4ce1f9f"
 
   url "https://updates.omniview.dev/releases/feature-ui-next/#{version}/Omniview_#{version}_darwin_universal.dmg"
   name "Omniview (feature-ui-next)"
