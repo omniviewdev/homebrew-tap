@@ -1,6 +1,6 @@
 cask "omniview" do
-  version "0.37.0"
-  sha256 "649e4ff85eb6c88e77e54020f1cb3955b26a65a9ebf367c587a3ec31b13bdf7d"
+  version "0.38.0"
+  sha256 "b8b9f57b4074d13281b0324adbe4f5e634faca10486802ca72006e88be043377"
 
   url "https://github.com/omniviewdev/omniview/releases/download/v#{version}/Omniview_#{version}_darwin_universal.dmg"
   name "Omniview"
