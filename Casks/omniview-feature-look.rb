@@ -1,6 +1,6 @@
 cask "omniview-feature-look" do
-  version "0.38.1-feature-look.1921.1"
-  sha256 "99829adb0e72acc1666253828bd5ba853cc3189380aeac33624afb7148da11b4"
+  version "0.38.1-feature-look.1922.1"
+  sha256 "bbf199031311426148724d3bd4d6106d99894a6b7953afe517fbf3b510e8b278"
 
   url "https://updates.omniview.dev/releases/feature-look/#{version}/Omniview_#{version}_darwin_universal.dmg"
   name "Omniview (feature-look)"
