@@ -1,6 +1,6 @@
 cask "omniview-nightly" do
-  version "0.0.0-nightly.20261231.186.1"
-  sha256 "bc1b8b7902fe827fc4f207269793f5aee31d27adabf2e134769615ba8a507ae7"
+  version "0.0.0-nightly.20270102.188.1"
+  sha256 "0cc35a01fcc3d5ad80323bddab4e37286cf1c5aea9d08032eec745177d83fe9b"
 
   url "https://github.com/omniviewdev/omniview/releases/download/nightly/Omniview_#{version}_darwin_universal.dmg"
   name "Omniview Nightly"
